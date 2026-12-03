@@ -453,77 +453,7 @@ function selectTopic(topicId) {
                 </div>
             </section>
 
-            <section class="practical-section weapon-practical">
-                <div class="practical-header">
-                    <span class="section-tag">HANDS-ON PRACTICAL</span>
-                    <h2>4. Weaponization Lab</h2>
-                    <p>
-                        Complete the steps to prepare a simulated
-                        training package.
-                    </p>
-                </div>
-
-                <div class="practical-card">
-                    <div class="practical-card-header">
-                        <span class="practical-icon">🧪</span>
-                        <div>
-                            <h3>Training Scenario</h3>
-                            <p>Target: ABC Technologies</p>
-                        </div>
-                    </div>
-
-                    <p class="practical-instruction">
-                        Select the correct components to complete
-                        the weaponization simulation.
-                    </p>
-
-                    <div class="weapon-task">
-                        <label for="weaponFile">1. Select a file</label>
-                        <select id="weaponFile">
-                            <option value="">Choose a file</option>
-                            <option value="document">Training document</option>
-                            <option value="image">Image file</option>
-                            <option value="audio">Audio file</option>
-                        </select>
-                    </div>
-
-                    <div class="weapon-task">
-                        <label for="weaponWeakness">2. Identify a weakness</label>
-                        <select id="weaponWeakness">
-                            <option value="">Choose a weakness</option>
-                            <option value="outdated">Outdated software</option>
-                            <option value="strong">Strong password policy</option>
-                            <option value="backup">Regular data backups</option>
-                        </select>
-                    </div>
-
-                    <div class="weapon-task">
-                        <label for="weaponExploit">3. Select an exploit concept</label>
-                        <select id="weaponExploit">
-                            <option value="">Choose an option</option>
-                            <option value="simulated">Simulated vulnerability demonstration</option>
-                            <option value="firewall">Firewall protection</option>
-                            <option value="antivirus">Antivirus scanning</option>
-                        </select>
-                    </div>
-
-                    <button id="prepareWeaponPackage" class="practical-button">
-                        Prepare Training Package
-                    </button>
-
-                    <div id="weaponPracticalResult" class="weapon-practical-result">
-                        <p>
-                            Complete all three steps to prepare
-                            your training package.
-                        </p>
-                    </div>
-                </div>
-
-                <p class="practical-note">
-                    Training simulation only. No malware is created
-                    or executed.
-                </p>
-            </section>
+            
         `;
 
         setupWeaponizationInteractive();
