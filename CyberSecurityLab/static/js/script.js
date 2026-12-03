@@ -527,7 +527,6 @@ function selectTopic(topicId) {
         `;
 
         setupWeaponizationInteractive();
-        setupWeaponizationPractical();
 
 
     // =====================================
