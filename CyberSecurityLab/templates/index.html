@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberSecurityLab | Cyber Security Learning</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="logo">
+                <h2>CyberSecurityLab</h2>
+                <p>Cyber Security Course</p>
+            </div>
+
+            <div class="course-info">
+                <span>WEEK 10</span>
+                <h3>Learning Topics</h3>
+                <p>Cyber Kill Chain, Privacy & Anonymity</p>
+            </div>
+
+            <nav class="topic-navigation" id="topicNavigation">
+                <!-- Topic buttons will be added using JavaScript -->
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <button id="mobileMenuBtn" class="mobile-menu-btn">
+                    ☰
+                </button>
+
+                <div>
+                    <p>COMP3143 • WEEK 10</p>
+                    <h2>Cyber Security Learning</h2>
+                </div>
+            </header>
+<section class="content-area" id="topicContent">
+</section>
+           
+        </main>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
