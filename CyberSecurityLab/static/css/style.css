@@ -4126,3 +4126,77 @@ html {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
+
+/* ONLINE TRACKING - COMPACT ONE-SCREEN LAYOUT */
+
+.tracking-interactive {
+    width: 100%;
+    max-width: none;
+    margin: 15px 0;
+}
+
+.tracking-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: nowrap;
+    margin: 12px 0 18px;
+}
+
+.tracking-node {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 6px;
+}
+
+.tracking-node span {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.tracking-arrow {
+    flex-shrink: 0;
+}
+
+.tracking-detail {
+    padding: 18px 22px;
+}
+
+.tracking-detail h3 {
+    margin: 7px 0;
+}
+
+.tracking-detail p {
+    line-height: 1.5;
+    margin: 7px 0;
+}
+
+.tracking-detail h4 {
+    margin: 10px 0 5px;
+}
+
+.tracking-detail ul {
+    margin: 5px 0 10px;
+    padding-left: 20px;
+}
+
+.tracking-detail li {
+    line-height: 1.5;
+    margin: 2px 0;
+}
+
+.tracking-example {
+    padding: 10px 13px;
+    margin-top: 10px;
+}
+
+.tracking-example p {
+    margin: 4px 0 0;
+}
+
+.tracking-controls {
+    margin-top: 12px;
+    padding-top: 10px;
+}
+
