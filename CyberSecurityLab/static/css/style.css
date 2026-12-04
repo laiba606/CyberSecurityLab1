@@ -424,82 +424,6 @@ button {
     }
 }
 
-/* CYBER KILL CHAIN DIAGRAM */
-.kill-chain-diagram {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-    margin: 25px 0;
-    padding: 20px;
-    background: #0b1120;
-    border: 1px solid #243247;
-    border-radius: 12px;
-}
-
-.chain-stage {
-    flex: 1 1 130px;
-    min-height: 85px;
-    padding: 13px;
-    background: #16243a;
-    border: 1px solid #334155;
-    border-radius: 9px;
-    color: #cbd5e1;
-    font-size: 13px;
-    font-weight: 600;
-    transition: 0.2s;
-}
-
-.chain-stage span {
-    display: block;
-    color: #38bdf8;
-    font-size: 12px;
-    margin-bottom: 8px;
-}
-
-.chain-stage:hover {
-    border-color: #38bdf8;
-    transform: translateY(-3px);
-}
-
-.chain-stage.active {
-    background: #123653;
-    border: 1px solid #38bdf8;
-    color: #ffffff;
-    box-shadow: 0 0 15px rgba(56, 189, 248, 0.12);
-}
-
-.chain-arrow {
-    color: #38bdf8;
-    font-size: 22px;
-    font-weight: bold;
-}
-
-.stage-detail {
-    background: #111f33;
-    border: 1px solid #2a3d56;
-    border-radius: 12px;
-    padding: 25px;
-    margin-top: 20px;
-}
-
-.stage-detail h3 {
-    color: #ffffff;
-    font-size: 22px;
-    margin: 10px 0 15px;
-}
-
-.stage-detail h4 {
-    color: #38bdf8;
-    font-size: 14px;
-    margin: 20px 0 8px;
-}
-
-.stage-detail p {
-    color: #b8c5d6;
-    line-height: 1.8;
-}
 
 /* MOBILE DIAGRAM */
 @media (max-width: 768px) {
@@ -1061,175 +985,6 @@ button {
     margin-top: 15px;
 }
 
-/* RECONNAISSANCE REPORT */
-.report-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 15px;
-    flex-wrap: wrap;
-}
-
-.report-label {
-    color: #38bdf8;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-}
-
-.report-header h3 {
-    color: #f1f5f9;
-    font-size: 23px;
-    margin: 9px 0 5px;
-}
-
-.report-header p {
-    color: #94a3b8;
-    font-size: 13px;
-    margin: 0;
-}
-
-.report-status {
-    background: #153c32;
-    color: #86efac;
-    padding: 8px 12px;
-    border-radius: 20px;
-    font-size: 12px;
-}
-
-.report-summary {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 12px;
-    margin: 25px 0;
-}
-
-.report-stat {
-    background: #17263b;
-    border: 1px solid #293e58;
-    border-radius: 10px;
-    padding: 15px;
-}
-
-.report-stat span {
-    display: block;
-    color: #94a3b8;
-    font-size: 11px;
-    margin-bottom: 9px;
-}
-
-.report-stat strong {
-    color: #e2e8f0;
-    font-size: 14px;
-}
-
-.report-success {
-    color: #86efac !important;
-}
-
-.report-divider {
-    height: 1px;
-    background: #293e58;
-    margin: 22px 0;
-}
-
-.report-findings-heading h4 {
-    color: #f1f5f9;
-    margin: 0 0 5px;
-}
-
-.report-findings-heading p {
-    color: #94a3b8;
-    font-size: 12px;
-}
-
-.report-findings {
-    display: grid;
-    gap: 10px;
-}
-
-.report-item {
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    padding: 13px;
-    background: #17263b;
-    border: 1px solid #293e58;
-    border-radius: 9px;
-}
-
-.report-item-icon {
-    width: 38px;
-    height: 38px;
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #203b56;
-    color: #38bdf8;
-    border-radius: 9px;
-    font-size: 18px;
-}
-
-.report-item div {
-    flex: 1;
-    min-width: 0;
-}
-
-.report-item strong {
-    color: #e2e8f0;
-    font-size: 13px;
-}
-
-.report-item p {
-    color: #94a3b8;
-    font-size: 12px;
-    margin: 5px 0 0;
-    overflow-wrap: anywhere;
-}
-
-.report-item-tag {
-    color: #7dd3fc;
-    background: #203b56;
-    padding: 5px 8px;
-    border-radius: 5px;
-    font-size: 10px;
-}
-
-.report-conclusion {
-    margin-top: 20px;
-    padding: 17px;
-    background: #142b3d;
-    border-left: 3px solid #38bdf8;
-    border-radius: 5px;
-}
-
-.report-conclusion span {
-    color: #38bdf8;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 1px;
-}
-
-.report-conclusion p {
-    color: #cbd5e1;
-    font-size: 13px;
-    line-height: 1.7;
-    margin: 9px 0 0;
-}
-
-.report-footer {
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    margin-top: 20px;
-    padding-top: 14px;
-    border-top: 1px solid #293e58;
-    color: #64748b;
-    font-size: 9px;
-    letter-spacing: 1px;
-}
-
 /* RECONNAISSANCE MOBILE */
 @media (max-width: 600px) {
     .practical-grid {
@@ -1298,142 +1053,6 @@ button {
 @media (max-width: 600px) {
     .weapon-node {
         padding: 12px;
-    }
-}
-
-/* WEAPONIZATION HANDS-ON PRACTICAL */
-.weapon-practical {
-    margin-top: 35px;
-    padding: 25px;
-    background: #101b2d;
-    border: 1px solid #263b55;
-    border-radius: 16px;
-}
-
-.weapon-practical h2 {
-    color: #f1f5f9;
-    font-size: 22px;
-    margin-bottom: 10px;
-}
-
-.weapon-practical > p {
-    color: #94a3b8;
-    font-size: 14px;
-    line-height: 1.7;
-}
-
-.weapon-practical h3 {
-    color: #e2e8f0;
-    font-size: 17px;
-    margin: 20px 0 8px;
-}
-
-.weapon-practical .weapon-task {
-    margin-top: 20px;
-    padding: 22px;
-    background: #142238;
-    border: 1px solid #2c415d;
-    border-radius: 12px;
-}
-
-.weapon-practical .weapon-task h3 {
-    margin-top: 0;
-    color: #38bdf8;
-}
-
-.weapon-practical .weapon-task p {
-    color: #94a3b8;
-    font-size: 13px;
-    line-height: 1.6;
-}
-
-.weapon-practical .weapon-task label {
-    display: block;
-    color: #e2e8f0;
-    font-size: 13px;
-    font-weight: 600;
-    margin: 20px 0 9px;
-}
-
-.weapon-practical select {
-    width: 100%;
-    padding: 13px 15px;
-    background: #0b1627;
-    color: #e2e8f0;
-    border: 1px solid #334b66;
-    border-radius: 9px;
-    outline: none;
-    font-size: 13px;
-    cursor: pointer;
-    transition: 0.2s ease;
-}
-
-.weapon-practical select:hover,
-.weapon-practical select:focus {
-    border-color: #38bdf8;
-    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.10);
-}
-
-.weapon-practical select option {
-    background: #142238;
-    color: #e2e8f0;
-}
-
-.weapon-practical .practical-button,
-.weapon-practical button {
-    padding: 12px 20px;
-    margin-top: 22px;
-    background: #0284c7;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.2s ease;
-}
-
-.weapon-practical .practical-button:hover,
-.weapon-practical button:hover {
-    background: #0369a1;
-    transform: translateY(-1px);
-}
-
-.weapon-practical .weapon-practical-result {
-    margin-top: 20px;
-    padding: 17px;
-    background: #142238;
-    border: 1px solid #334b66;
-    border-radius: 10px;
-    color: #cbd5e1;
-    font-size: 13px;
-    line-height: 1.7;
-}
-
-.weapon-practical .weapon-success {
-    border-color: #166534;
-    background: #12352e;
-    color: #86efac;
-}
-
-.weapon-practical .weapon-error {
-    border-color: #7f1d1d;
-    background: #3b2027;
-    color: #fca5a5;
-}
-
-@media (max-width: 600px) {
-    .weapon-practical {
-        padding: 16px;
-    }
-
-    .weapon-practical .weapon-task {
-        padding: 16px;
-    }
-
-    .weapon-practical .practical-button,
-    .weapon-practical button {
-        width: 100%;
     }
 }
 
@@ -1515,7 +1134,21 @@ button {
     gap: 8px;
     margin: 25px 0;
 }
-
+/* EXPLOITATION INTERACTIVE BLOCK WIDTH */
+.exploit-interactive {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+/* EXPLOITATION INTERACTIVE BLOCK WIDTH */
+.exploit-interactive {
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box;
+    margin-left: 0;
+    margin-right: 0;
+}
 .exploit-node {
     width: 100%;
     max-width: 420px;
@@ -1704,15 +1337,42 @@ button {
     cursor: not-allowed;
 }
 
-/* INSTALLATION INTERACTIVE DIAGRAM */
+
+/* =====================================
+   INSTALLATION INTERACTIVE DIAGRAM
+===================================== */
+
 .install-interactive {
-    max-width: 650px;
-    margin: 20px auto;
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 20px 0 !important;
     padding: 20px;
     background: #101b2d;
     border: 1px solid #263b55;
     border-radius: 14px;
+    box-sizing: border-box;
 }
+
+/* INSTALLATION FOUR-STEP DIAGRAM */
+
+.installation-diagram {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: 100%;
+    max-width: 100%;
+    gap: 12px;
+    margin: 20px 0;
+    box-sizing: border-box;
+}
+
+.installation-diagram-step {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+/* INSTALLATION PROGRESS */
 
 .install-progress {
     display: flex;
@@ -1738,6 +1398,8 @@ button {
     transition: width 0.3s ease;
 }
 
+/* INSTALLATION CONTENT */
+
 .install-content {
     min-height: 135px;
 }
@@ -1755,6 +1417,8 @@ button {
     line-height: 1.6;
 }
 
+/* INSTALLATION EXAMPLE */
+
 .install-example {
     padding: 12px;
     margin-top: 15px;
@@ -1771,6 +1435,8 @@ button {
 .install-example p {
     margin: 5px 0 0;
 }
+
+/* INSTALLATION BUTTONS */
 
 .install-controls {
     display: flex;
@@ -1799,15 +1465,36 @@ button {
     cursor: not-allowed;
 }
 
-/* COMMAND & CONTROL INTERACTIVE DIAGRAM */
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .installation-diagram {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .install-interactive {
+        padding: 16px;
+    }
+}
+
+
+/* =====================================
+   COMMAND & CONTROL INTERACTIVE DIAGRAM
+===================================== */
+
 .c2-interactive {
-    max-width: 650px;
-    margin: 20px auto;
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 20px 0 !important;
     padding: 20px;
     background: #101b2d;
     border: 1px solid #263b55;
     border-radius: 14px;
+    box-sizing: border-box;
 }
+
+/* C2 PROGRESS */
 
 .c2-progress {
     display: flex;
@@ -1833,6 +1520,8 @@ button {
     transition: width 0.3s ease;
 }
 
+/* C2 CONTENT */
+
 .c2-content {
     min-height: 135px;
 }
@@ -1850,6 +1539,8 @@ button {
     line-height: 1.6;
 }
 
+/* C2 EXAMPLE */
+
 .c2-example {
     padding: 12px;
     margin-top: 15px;
@@ -1866,6 +1557,8 @@ button {
 .c2-example p {
     margin: 5px 0 0;
 }
+
+/* C2 CONTROLS */
 
 .c2-controls {
     display: flex;
@@ -1894,15 +1587,32 @@ button {
     cursor: not-allowed;
 }
 
-/* ACTIONS ON OBJECTIVES INTERACTIVE DIAGRAM */
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .c2-interactive {
+        padding: 16px;
+    }
+}
+
+
+/* =====================================
+   ACTIONS ON OBJECTIVES INTERACTIVE DIAGRAM
+===================================== */
+
 .objective-interactive {
-    max-width: 650px;
-    margin: 20px auto;
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 20px 0 !important;
     padding: 20px;
     background: #101b2d;
     border: 1px solid #263b55;
     border-radius: 14px;
+    box-sizing: border-box;
 }
+
+/* OBJECTIVES PROGRESS */
 
 .objective-progress {
     display: flex;
@@ -1928,6 +1638,8 @@ button {
     transition: width 0.3s ease;
 }
 
+/* OBJECTIVES CONTENT */
+
 .objective-content {
     min-height: 135px;
 }
@@ -1945,6 +1657,8 @@ button {
     line-height: 1.6;
 }
 
+/* OBJECTIVES EXAMPLE */
+
 .objective-example {
     padding: 12px;
     margin-top: 15px;
@@ -1961,6 +1675,8 @@ button {
 .objective-example p {
     margin: 5px 0 0;
 }
+
+/* OBJECTIVES CONTROLS */
 
 .objective-controls {
     display: flex;
@@ -1990,7 +1706,8 @@ button {
     cursor: not-allowed;
 }
 
-/* ACTIONS ON OBJECTIVES MOBILE */
+/* MOBILE RESPONSIVE */
+
 @media (max-width: 600px) {
     .objective-interactive {
         padding: 16px;
@@ -2004,6 +1721,7 @@ button {
         padding: 10px 14px;
     }
 }
+
 /* PRIVACY COMPARISON CARDS */
 
 .privacy-comparison {
@@ -4128,4 +3846,283 @@ html::-webkit-scrollbar-thumb:hover {
 html {
     scrollbar-width: thin;
     scrollbar-color: #334155 #0b1120;
+}
+.recon2-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.recon2-nav-btn {
+    padding: 11px 22px;
+    border: 1px solid #2563eb;
+    border-radius: 8px;
+    background: #1e3a8a;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.recon2-nav-btn:hover:not(:disabled) {
+    background: #2563eb;
+}
+
+.recon2-nav-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* =====================================
+   EXPLOITATION FOUR-STEP DIAGRAM
+===================================== */
+
+.exploit-diagram {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.exploit-diagram-step {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px 14px;
+    min-height: 110px;
+    background: #111c30;
+    border: 1px solid #293e58;
+    border-radius: 10px;
+    color: #cbd5e1;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.exploit-diagram-step span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: #1e3a8a;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.exploit-diagram-step strong {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.exploit-diagram-step:hover {
+    border-color: #3b82f6;
+    background: #172b48;
+}
+
+.exploit-diagram-step.active {
+    background: #172f55;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.12);
+}
+
+.exploit-diagram-step.completed {
+    border-color: #2563eb;
+}
+
+@media (max-width: 650px) {
+    .exploit-diagram {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* INSTALLATION FOUR-STEP DIAGRAM */
+
+.installation-diagram {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.installation-diagram-step {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px 14px;
+    min-height: 110px;
+    background: #111c30;
+    border: 1px solid #293e58;
+    border-radius: 10px;
+    color: #cbd5e1;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.installation-diagram-step span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: #1e3a8a;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.installation-diagram-step strong {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.installation-diagram-step:hover {
+    border-color: #3b82f6;
+    background: #172b48;
+}
+
+.installation-diagram-step.active {
+    background: #172f55;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.12);
+}
+
+.installation-diagram-step.completed {
+    border-color: #2563eb;
+}
+
+@media (max-width: 650px) {
+    .installation-diagram {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+/* COMMAND & CONTROL DIAGRAM */
+
+.c2-diagram {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.c2-diagram-step {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px 14px;
+    min-height: 110px;
+    background: #111c30;
+    border: 1px solid #293e58;
+    border-radius: 10px;
+    color: #cbd5e1;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.c2-diagram-step span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: #1e3a8a;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.c2-diagram-step strong {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.c2-diagram-step:hover {
+    border-color: #3b82f6;
+    background: #172b48;
+}
+
+.c2-diagram-step.active {
+    background: #172f55;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.12);
+}
+
+.c2-diagram-step.completed {
+    border-color: #2563eb;
+}
+
+@media (max-width: 650px) {
+    .c2-diagram {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+/* ACTIONS ON OBJECTIVES DIAGRAM */
+
+.actions-diagram {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.actions-diagram-step {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 18px 14px;
+    min-height: 110px;
+    background: #111c30;
+    border: 1px solid #293e58;
+    border-radius: 10px;
+    color: #cbd5e1;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.actions-diagram-step span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: #1e3a8a;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.actions-diagram-step strong {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.actions-diagram-step:hover {
+    border-color: #3b82f6;
+    background: #172b48;
+}
+
+.actions-diagram-step.active {
+    background: #172f55;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.12);
+}
+
+.actions-diagram-step.completed {
+    border-color: #2563eb;
+}
+
+@media (max-width: 650px) {
+    .actions-diagram {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
