@@ -216,98 +216,27 @@ function selectTopic(topicId) {
                                 Example: Finding out who works as the IT Manager.
                             </p>
                         </div>
+
                     </div>
+                                       </div>
+
+                    <!-- PREVIOUS / NEXT BUTTONS -->
+                    <div class="recon2-navigation">
+                        <button type="button" id="recon2Previous" class="recon2-nav-btn">
+                            ← Previous
+                        </button>
+
+                        <button type="button" id="recon2Next" class="recon2-nav-btn">
+                            Next →
+                        </button>
+                    </div>
+
+                </div>
+            </section> 
                 </div>
             </section>
 
-            <section class="recon-practical">
-                <div class="practical-header">
-                    <span class="recon2-label">HANDS-ON PRACTICAL</span>
-                    <h2>3. Company Information Investigation</h2>
-                    <p>
-                        Apply what you learned by examining a fictional
-                        company and collecting its information.
-                    </p>
-                </div>
-
-                <div class="practical-target">
-                    <h3>Target: ABC Technologies</h3>
-                    <p>A fictional organization created for this practical.</p>
-                </div>
-
-                <button class="practical-start" id="startInvestigation">
-                    Start Investigation
-                </button>
-
-                <div id="investigationArea" style="display:none;">
-                    <h3>Step 1: Examine Company Information</h3>
-                    <p>
-                        Inspect each information source to discover
-                        details about the company.
-                    </p>
-
-                    <div class="practical-grid">
-
-                        <div class="practical-card">
-                            <h4>Company Website</h4>
-                            <span>Public Service</span>
-                            <p id="finding0">Information not collected.</p>
-                            <button data-finding="0">Inspect Information</button>
-                        </div>
-
-                        <div class="practical-card">
-                            <h4>Staff Information</h4>
-                            <span>People & Roles</span>
-                            <p id="finding1">Information not collected.</p>
-                            <button data-finding="1">Inspect Information</button>
-                        </div>
-
-                        <div class="practical-card">
-                            <h4>Contact Information</h4>
-                            <span>Email Patterns</span>
-                            <p id="finding2">Information not collected.</p>
-                            <button data-finding="2">Inspect Information</button>
-                        </div>
-
-                        <div class="practical-card">
-                            <h4>Technology Information</h4>
-                            <span>Public Technologies</span>
-                            <p id="finding3">Information not collected.</p>
-                            <button data-finding="3">Inspect Information</button>
-                        </div>
-
-                        <div class="practical-card">
-                            <h4>Business Information</h4>
-                            <span>Relationships</span>
-                            <p id="finding4">Information not collected.</p>
-                            <button data-finding="4">Inspect Information</button>
-                        </div>
-
-                    </div>
-
-                    <div class="practical-progress">
-                        <div class="progress-info">
-                            <strong>Investigation Progress</strong>
-                            <span id="progressText">0 / 5</span>
-                        </div>
-                        <div class="progress-track">
-                            <div id="progressBar"></div>
-                        </div>
-                    </div>
-
-                    <button id="generateReport" class="practical-start" disabled>
-                        Generate Reconnaissance Report
-                    </button>
-
-                    <div id="reconReport" class="recon-report" style="display:none;"></div>
-                </div>
-
-                <p class="practical-note">
-                    Training simulation only. No real website,
-                    network, or organization is scanned.
-                </p>
-            </section>
-
+           
             <div class="recon2-info-grid">
                 <section class="recon2-info-card">
                     <div class="recon2-info-heading">
@@ -346,7 +275,7 @@ function selectTopic(topicId) {
         `;
 
         setupReconInteractive();
-        setupReconPractical();
+        setupReconNavigation();
 
 
     // =====================================
@@ -450,14 +379,22 @@ function selectTopic(topicId) {
                             </p>
                         </div>
                     </div>
+                    <div class="recon2-navigation">
+    <button type="button" id="weaponPrevious" class="recon2-nav-btn">
+        ← Previous
+    </button>
+
+    <button type="button" id="weaponNext" class="recon2-nav-btn">
+        Next →
+    </button>
+</div>
                 </div>
             </section>
 
-            
+           
         `;
 
         setupWeaponizationInteractive();
-
 
     // =====================================
     // TOPIC 04 - DELIVERY
@@ -565,11 +502,35 @@ function selectTopic(topicId) {
             </section>
 
             <section class="lesson-section">
-                <h2>3. Interactive Exploitation Process</h2>
+                <h2>3.Exploitation Process</h2>
                 <p>
                     Explore the four steps using Next and Previous.
                 </p>
+<!-- EXPLOITATION FOUR-STEP DIAGRAM -->
 
+<div class="exploit-diagram">
+
+    <button type="button" class="exploit-diagram-step active" data-step="0">
+        <span>01</span>
+        <strong>Identify Weakness</strong>
+    </button>
+
+    <button type="button" class="exploit-diagram-step" data-step="1">
+        <span>02</span>
+        <strong>Target Vulnerability</strong>
+    </button>
+
+    <button type="button" class="exploit-diagram-step" data-step="2">
+        <span>03</span>
+        <strong>Gain Unauthorized Access</strong>
+    </button>
+
+    <button type="button" class="exploit-diagram-step" data-step="3">
+        <span>04</span>
+        <strong>Exploitation Successful</strong>
+    </button>
+
+</div>
                 <div class="exploit-interactive">
                     <div class="exploit-progress">
                         <span id="exploitStepNumber">STEP 01 / 04</span>
@@ -638,11 +599,34 @@ function selectTopic(topicId) {
             </section>
 
             <section class="lesson-section">
-                <h2>3. Interactive Installation Process</h2>
+                <h2>3. Installation Process</h2>
                 <p>
                     Explore the four steps using Next and Previous.
                 </p>
+<!-- INSTALLATION FOUR-STEP DIAGRAM -->
+<div class="installation-diagram">
 
+    <button type="button" class="installation-diagram-step active" data-step="0">
+        <span>01</span>
+        <strong>Prepare Installation</strong>
+    </button>
+
+    <button type="button" class="installation-diagram-step" data-step="1">
+        <span>02</span>
+        <strong>Install Malware</strong>
+    </button>
+
+    <button type="button" class="installation-diagram-step" data-step="2">
+        <span>03</span>
+        <strong>Run in Background</strong>
+    </button>
+
+    <button type="button" class="installation-diagram-step" data-step="3">
+        <span>04</span>
+        <strong>Maintain Access</strong>
+    </button>
+
+</div>
                 <div class="install-interactive">
 
                     <div class="install-progress">
@@ -722,12 +706,35 @@ function selectTopic(topicId) {
             </section>
 
             <section class="lesson-section">
-                <h2>3. Interactive Command & Control Process</h2>
+                <h2>3.Command & Control Process</h2>
                 <p>
                     Explore the four steps using Next and Previous.
                 </p>
+<!-- COMMAND & CONTROL FOUR-STEP DIAGRAM -->
+<div class="c2-diagram">
 
-                <div class="c2-interactive">
+    <button type="button" class="c2-diagram-step active" data-step="0">
+        <span>01</span>
+        <strong>Establish Communication</strong>
+    </button>
+
+    <button type="button" class="c2-diagram-step" data-step="1">
+        <span>02</span>
+        <strong>Send Commands</strong>
+    </button>
+
+    <button type="button" class="c2-diagram-step" data-step="2">
+        <span>03</span>
+        <strong>Receive Information</strong>
+    </button>
+
+    <button type="button" class="c2-diagram-step" data-step="3">
+        <span>04</span>
+        <strong>Remote Control</strong>
+    </button>
+
+</div>
+         <div class="c2-interactive">
 
                     <div class="c2-progress">
                         <span id="c2StepNumber">STEP 01 / 04</span>
@@ -809,8 +816,31 @@ function selectTopic(topicId) {
                 <p>
                     Explore how an attacker may attempt to achieve their final objective.
                 </p>
+             <!-- ACTIONS ON OBJECTIVES FOUR-STEP DIAGRAM -->
+<div class="actions-diagram">
 
-                <div class="objective-interactive">
+    <button type="button" class="actions-diagram-step active" data-step="0">
+        <span>01</span>
+        <strong>Access Target Data</strong>
+    </button>
+
+    <button type="button" class="actions-diagram-step" data-step="1">
+        <span>02</span>
+        <strong>Steal Information</strong>
+    </button>
+
+    <button type="button" class="actions-diagram-step" data-step="2">
+        <span>03</span>
+        <strong>Modify or Disrupt Data</strong>
+    </button>
+
+    <button type="button" class="actions-diagram-step" data-step="3">
+        <span>04</span>
+        <strong>Achieve Final Objective</strong>
+    </button>
+
+</div>   
+              <div class="objective-interactive">
                     <div class="objective-progress">
                         <span id="objectiveStepNumber">STEP 1 OF 4</span>
                         <span id="objectiveStepName">Access Target Data</span>
@@ -1219,10 +1249,6 @@ function selectTopic(topicId) {
                 </p>
             </div>
         </div>
-
-        <p class="tracking-hint">
-            <span>ⓘ</span> Select another component to explore it.
-        </p>
 
     </div>
 </section>
@@ -2765,7 +2791,6 @@ function setupReconInteractive() {
     });
 }
 
-
 // =========================================
 // WEAPONIZATION INTERACTIVE DIAGRAM
 // =========================================
@@ -2800,86 +2825,73 @@ function setupWeaponizationInteractive() {
         }
     };
 
-    const nodes = document.querySelectorAll(".weapon-node");
+    const nodes = Array.from(document.querySelectorAll(".weapon-node"));
+
     const title = document.getElementById("weaponTitle");
     const description = document.getElementById("weaponDescription");
     const example = document.getElementById("weaponExample");
 
-    nodes.forEach(node => {
+    const previousBtn = document.getElementById("weaponPrevious");
+    const nextBtn = document.getElementById("weaponNext");
+
+    if (!nodes.length || !title || !description || !example ||
+        !previousBtn || !nextBtn) return;
+
+    function showWeaponStep(index) {
+
+        if (index < 0 || index >= nodes.length) return;
+
+        nodes.forEach((node, i) => {
+            node.classList.toggle("active", i === index);
+        });
+
+        const selected = weaponData[nodes[index].dataset.weapon];
+
+        if (selected) {
+            title.textContent = selected.title;
+            description.textContent = selected.description;
+            example.textContent = selected.example;
+        }
+
+        previousBtn.disabled = index === 0;
+        nextBtn.disabled = index === nodes.length - 1;
+    }
+
+    // Click on interactive cards
+    nodes.forEach((node, index) => {
         node.addEventListener("click", () => {
-            nodes.forEach(item => item.classList.remove("active"));
-            node.classList.add("active");
-
-            const selected = weaponData[node.dataset.weapon];
-
-            if (selected) {
-                title.textContent = selected.title;
-                description.textContent = selected.description;
-                example.textContent = selected.example;
-            }
+            showWeaponStep(index);
         });
     });
-}
 
+    // Previous button
+    previousBtn.addEventListener("click", () => {
 
-// =========================================
-// WEAPONIZATION PRACTICAL
-// =========================================
+        const activeIndex = nodes.findIndex(node =>
+            node.classList.contains("active")
+        );
 
-function setupWeaponizationPractical() {
-
-    const prepareButton = document.getElementById("prepareWeaponPackage");
-    const result = document.getElementById("weaponPracticalResult");
-
-    if (!prepareButton || !result) return;
-
-    prepareButton.addEventListener("click", () => {
-
-        const file = document.getElementById("weaponFile").value;
-        const weakness = document.getElementById("weaponWeakness").value;
-        const exploit = document.getElementById("weaponExploit").value;
-
-        if (!file || !weakness || !exploit) {
-            result.innerHTML = `
-                <p class="weapon-error">
-                    Please complete all three steps first.
-                </p>
-            `;
-            return;
-        }
-
-        if (
-            file === "document" &&
-            weakness === "outdated" &&
-            exploit === "simulated"
-        ) {
-            result.innerHTML = `
-                <div class="weapon-success">
-                    <h3>✓ Training Package Prepared</h3>
-                    <p><strong>Target:</strong> ABC Technologies</p>
-                    <p><strong>Selected File:</strong> Training document</p>
-                    <p><strong>Identified Weakness:</strong> Outdated software</p>
-                    <p>
-                        <strong>Exploit Concept:</strong>
-                        Simulated vulnerability demonstration
-                    </p>
-                    <p class="weapon-result-note">
-                        The simulated components are ready for the next
-                        stage: Delivery.
-                    </p>
-                </div>
-            `;
-        } else {
-            result.innerHTML = `
-                <p class="weapon-error">
-                    Some selections are not suitable for this scenario.
-                    Review the weaponization steps and try again.
-                </p>
-            `;
-        }
+        showWeaponStep(activeIndex - 1);
     });
-}
 
+    // Next button
+    nextBtn.addEventListener("click", () => {
+
+        const activeIndex = nodes.findIndex(node =>
+            node.classList.contains("active")
+        );
+
+        showWeaponStep(activeIndex + 1);
+    });
+
+    // Initial step
+    const initialIndex = Math.max(
+        0,
+        nodes.findIndex(node => node.classList.contains("active"))
+    );
+
+    showWeaponStep(initialIndex);
+}
 
 // =========================================
 // EXPLOITATION INTERACTIVE DIAGRAM
@@ -3017,6 +3029,10 @@ function setupInstallationInteractive() {
     const prevBtn = document.getElementById("installPrev");
     const nextBtn = document.getElementById("installNext");
 
+    const diagramSteps = document.querySelectorAll(
+        ".installation-diagram-step"
+    );
+
     if (
         !title || !description || !example ||
         !stepNumber || !stepName || !progressBar ||
@@ -3024,6 +3040,7 @@ function setupInstallationInteractive() {
     ) return;
 
     function showStep() {
+
         const step = steps[currentStep];
 
         title.textContent = step.title;
@@ -3038,6 +3055,21 @@ function setupInstallationInteractive() {
         progressBar.style.width =
             `${((currentStep + 1) / steps.length) * 100}%`;
 
+        // Update diagram steps
+        diagramSteps.forEach((node, index) => {
+
+            node.classList.toggle(
+                "active",
+                index === currentStep
+            );
+
+            node.classList.toggle(
+                "completed",
+                index < currentStep
+            );
+
+        });
+
         prevBtn.disabled = currentStep === 0;
 
         nextBtn.textContent =
@@ -3046,14 +3078,19 @@ function setupInstallationInteractive() {
                 : "Next →";
     }
 
+    // Previous button
     prevBtn.addEventListener("click", () => {
+
         if (currentStep > 0) {
             currentStep--;
             showStep();
         }
+
     });
 
+    // Next button
     nextBtn.addEventListener("click", () => {
+
         if (currentStep === steps.length - 1) {
             currentStep = 0;
         } else {
@@ -3061,10 +3098,24 @@ function setupInstallationInteractive() {
         }
 
         showStep();
+
+    });
+
+    // Clickable diagram steps
+    diagramSteps.forEach((node, index) => {
+
+        node.addEventListener("click", () => {
+
+            currentStep = index;
+            showStep();
+
+        });
+
     });
 
     showStep();
 }
+
 
 
 // =========================================
@@ -3115,6 +3166,10 @@ function setupC2Interactive() {
     const prevBtn = document.getElementById("c2Prev");
     const nextBtn = document.getElementById("c2Next");
 
+    const diagramSteps = document.querySelectorAll(
+        ".c2-diagram-step"
+    );
+
     if (
         !title || !description || !example ||
         !stepNumber || !stepName || !progressBar ||
@@ -3122,6 +3177,7 @@ function setupC2Interactive() {
     ) return;
 
     function showStep() {
+
         const step = steps[currentStep];
 
         title.textContent = step.title;
@@ -3136,6 +3192,21 @@ function setupC2Interactive() {
         progressBar.style.width =
             `${((currentStep + 1) / steps.length) * 100}%`;
 
+        // Update diagram active and completed steps
+        diagramSteps.forEach((node, index) => {
+
+            node.classList.toggle(
+                "active",
+                index === currentStep
+            );
+
+            node.classList.toggle(
+                "completed",
+                index < currentStep
+            );
+
+        });
+
         prevBtn.disabled = currentStep === 0;
 
         nextBtn.textContent =
@@ -3144,14 +3215,19 @@ function setupC2Interactive() {
                 : "Next →";
     }
 
+    // Previous button
     prevBtn.addEventListener("click", () => {
+
         if (currentStep > 0) {
             currentStep--;
             showStep();
         }
+
     });
 
+    // Next button
     nextBtn.addEventListener("click", () => {
+
         if (currentStep === steps.length - 1) {
             currentStep = 0;
         } else {
@@ -3159,10 +3235,24 @@ function setupC2Interactive() {
         }
 
         showStep();
+
+    });
+
+    // Clickable diagram steps
+    diagramSteps.forEach((node, index) => {
+
+        node.addEventListener("click", () => {
+
+            currentStep = index;
+            showStep();
+
+        });
+
     });
 
     showStep();
 }
+
 
 
 // =========================================
@@ -3213,6 +3303,10 @@ function setupObjectivesInteractive() {
     const prevButton = document.getElementById("objectivePrev");
     const nextButton = document.getElementById("objectiveNext");
 
+    const diagramSteps = document.querySelectorAll(
+        ".actions-diagram-step"
+    );
+
     if (
         !stepNumber || !stepName || !progressBar ||
         !title || !description || !example ||
@@ -3220,6 +3314,7 @@ function setupObjectivesInteractive() {
     ) return;
 
     function updateStep() {
+
         const step = steps[currentStep];
 
         stepNumber.textContent =
@@ -3234,6 +3329,21 @@ function setupObjectivesInteractive() {
         description.textContent = step.description;
         example.textContent = step.example;
 
+        // Update clickable diagram
+        diagramSteps.forEach((node, index) => {
+
+            node.classList.toggle(
+                "active",
+                index === currentStep
+            );
+
+            node.classList.toggle(
+                "completed",
+                index < currentStep
+            );
+
+        });
+
         prevButton.disabled = currentStep === 0;
 
         nextButton.textContent =
@@ -3242,14 +3352,19 @@ function setupObjectivesInteractive() {
                 : "Next →";
     }
 
+    // Previous button
     prevButton.addEventListener("click", () => {
+
         if (currentStep > 0) {
             currentStep--;
             updateStep();
         }
+
     });
 
+    // Next button
     nextButton.addEventListener("click", () => {
+
         if (currentStep === steps.length - 1) {
             currentStep = 0;
         } else {
@@ -3257,188 +3372,23 @@ function setupObjectivesInteractive() {
         }
 
         updateStep();
+
+    });
+
+    // Clickable diagram steps
+    diagramSteps.forEach((node, index) => {
+
+        node.addEventListener("click", () => {
+
+            currentStep = index;
+            updateStep();
+
+        });
+
     });
 
     updateStep();
 }
-
-
-// =========================================
-// RECONNAISSANCE PRACTICAL
-// =========================================
-
-function setupReconPractical() {
-
-    const startBtn = document.getElementById("startInvestigation");
-    const area = document.getElementById("investigationArea");
-
-    if (!startBtn || !area) return;
-
-    const findings = [
-        {
-            title: "Public Website",
-            value: "www.abc-tech.example",
-            category: "Service",
-            icon: "◎"
-        },
-        {
-            title: "Employee Information",
-            value: "Ahmed Khan — IT Manager",
-            category: "People",
-            icon: "♙"
-        },
-        {
-            title: "Email Address",
-            value: "ahmed@abc-tech.example",
-            category: "Email",
-            icon: "✉"
-        },
-        {
-            title: "Website Technology",
-            value: "WordPress",
-            category: "Technology",
-            icon: "⌘"
-        },
-        {
-            title: "Business Relationship",
-            value: "XYZ Solutions",
-            category: "Relationship",
-            icon: "⇄"
-        }
-    ];
-
-    let collected = [];
-
-    const inspectButtons = area.querySelectorAll("[data-finding]");
-    const progressText = document.getElementById("progressText");
-    const progressBar = document.getElementById("progressBar");
-    const reportBtn = document.getElementById("generateReport");
-    const report = document.getElementById("reconReport");
-
-    startBtn.addEventListener("click", () => {
-
-        collected = [];
-
-        area.style.display = "block";
-        report.style.display = "none";
-
-        inspectButtons.forEach(button => {
-            button.disabled = false;
-            button.textContent = "Inspect Information";
-        });
-
-        findings.forEach((item, index) => {
-            document.getElementById(`finding${index}`).textContent =
-                "Information not collected.";
-        });
-
-        progressText.textContent = "0 / 5";
-        progressBar.style.width = "0%";
-        reportBtn.disabled = true;
-
-        startBtn.textContent = "Restart Investigation";
-    });
-
-    inspectButtons.forEach(button => {
-        button.addEventListener("click", () => {
-
-            const index = Number(button.dataset.finding);
-
-            if (collected.includes(index)) return;
-
-            collected.push(index);
-
-            document.getElementById(`finding${index}`).textContent =
-                `${findings[index].title}: ${findings[index].value}`;
-
-            button.textContent = "Collected ✓";
-            button.disabled = true;
-
-            progressText.textContent = `${collected.length} / 5`;
-            progressBar.style.width =
-                `${(collected.length / 5) * 100}%`;
-
-            if (collected.length === 5) {
-                reportBtn.disabled = false;
-            }
-        });
-    });
-
-    reportBtn.addEventListener("click", () => {
-
-        if (collected.length !== findings.length) return;
-
-        const findingRows = findings.map(item => `
-            <div class="report-item">
-                <span class="report-item-icon">${item.icon}</span>
-                <div>
-                    <strong>${item.title}</strong>
-                    <p>${item.value}</p>
-                </div>
-                <span class="report-item-tag">${item.category}</span>
-            </div>
-        `).join("");
-
-        report.innerHTML = `
-            <div class="report-header">
-                <div>
-                    <span class="report-label">INVESTIGATION COMPLETE</span>
-                    <h3>Reconnaissance Report</h3>
-                    <p>ABC Technologies • Security Assessment</p>
-                </div>
-                <span class="report-status">✓ Completed</span>
-            </div>
-
-            <div class="report-summary">
-                <div class="report-stat">
-                    <span>Target Organization</span>
-                    <strong>ABC Technologies</strong>
-                </div>
-                <div class="report-stat">
-                    <span>Information Sources</span>
-                    <strong>05 / 05</strong>
-                </div>
-                <div class="report-stat">
-                    <span>Investigation Status</span>
-                    <strong class="report-success">Completed</strong>
-                </div>
-            </div>
-
-            <div class="report-divider"></div>
-
-            <div class="report-findings-heading">
-                <h4>Collected Information</h4>
-                <p>Information identified during the investigation</p>
-            </div>
-
-            <div class="report-findings">
-                ${findingRows}
-            </div>
-
-            <div class="report-conclusion">
-                <span>INVESTIGATION RESULT</span>
-                <p>
-                    Five information sources were examined successfully.
-                    Basic information about the fictional organization
-                    was collected during this training simulation.
-                </p>
-            </div>
-
-            <div class="report-footer">
-                <span>RECONNAISSANCE SIMULATION</span>
-                <span>TRAINING REPORT</span>
-            </div>
-        `;
-
-        report.style.display = "block";
-
-        report.scrollIntoView({
-            behavior: "smooth",
-            block: "nearest"
-        });
-    });
-}
-
 
 // =========================================
 // MOBILE MENU
@@ -3461,6 +3411,7 @@ selectTopic("intro");
 // ONLINE TRACKING INTERACTIVE DIAGRAM
 // =====================================
 
+
 // =====================================
 // ONLINE TRACKING INTERACTIVE DIAGRAM
 // =====================================
@@ -3477,8 +3428,7 @@ function setupOnlineTrackingInteractive() {
         network: {
             label: "COMPONENT 01",
             title: "🌐 Network Tracking",
-            description:
-                "Websites and network services can observe details about your internet connection.",
+            description: "Websites and network services can observe details about your internet connection.",
             heading: "What can be collected?",
             points: [
                 "Public IP address",
@@ -3486,15 +3436,13 @@ function setupOnlineTrackingInteractive() {
                 "Connection time",
                 "Approximate location"
             ],
-            example:
-                "When you visit a website, its server can usually see your public IP address."
+            example: "When you visit a website, its server can usually see your public IP address."
         },
 
         browser: {
             label: "COMPONENT 02",
             title: "🌍 Browser Tracking",
-            description:
-                "Websites use browser technologies to recognize and track browser activity.",
+            description: "Websites use browser technologies to recognize and track browser activity.",
             heading: "What can be collected?",
             points: [
                 "Cookies and local storage",
@@ -3502,15 +3450,13 @@ function setupOnlineTrackingInteractive() {
                 "Device and screen details",
                 "Browser fingerprint"
             ],
-            example:
-                "A cookie can help a website recognize your browser when you visit again."
+            example: "A cookie can help a website recognize your browser when you visit again."
         },
 
         account: {
             label: "COMPONENT 03",
             title: "👤 Account Tracking",
-            description:
-                "Online services can connect your activities to your signed-in account.",
+            description: "Online services can connect your activities to your signed-in account.",
             heading: "What can be collected?",
             points: [
                 "Login history",
@@ -3518,15 +3464,13 @@ function setupOnlineTrackingInteractive() {
                 "Account activity",
                 "Interactions with services"
             ],
-            example:
-                "A video platform may save the videos you watch in your signed-in account history."
+            example: "A video platform may save the videos you watch in your signed-in account history."
         },
 
         content: {
             label: "COMPONENT 04",
             title: "📄 Content Tracking",
-            description:
-                "Websites can record how you interact with their online content.",
+            description: "Websites can record how you interact with their online content.",
             heading: "What can be collected?",
             points: [
                 "Search queries",
@@ -3534,15 +3478,13 @@ function setupOnlineTrackingInteractive() {
                 "Videos watched",
                 "Links and buttons clicked"
             ],
-            example:
-                "Searching for laptops may lead a website to recommend similar products."
+            example: "Searching for laptops may lead a website to recommend similar products."
         },
 
         files: {
             label: "COMPONENT 05",
             title: "📁 File-Related Tracking",
-            description:
-                "Online services can collect information about files you upload, download, or share.",
+            description: "Online services can collect information about files you upload, download, or share.",
             heading: "What can be collected?",
             points: [
                 "File name and type",
@@ -3550,22 +3492,25 @@ function setupOnlineTrackingInteractive() {
                 "Upload and download time",
                 "File content when uploaded"
             ],
-            example:
-                "When you upload a PDF, the service may record its name, size, and upload time."
+            example: "When you upload a PDF, the service may record its name, size, and upload time."
         }
+
     };
 
     const keys = Object.keys(trackingData);
+    let currentIndex = 0;
 
-    // Show selected component
+    // DISPLAY SELECTED COMPONENT
     function showTrackingComponent(index) {
 
         if (index < 0 || index >= keys.length) return;
 
-        const selected = keys[index];
+        currentIndex = index;
+
+        const selected = keys[currentIndex];
         const data = trackingData[selected];
 
-        // Update active button
+        // Update active component button
         trackingNodes.forEach(node => {
 
             const isActive = node.dataset.tracking === selected;
@@ -3575,7 +3520,7 @@ function setupOnlineTrackingInteractive() {
 
         });
 
-        // Update component details
+        // Update component information
         trackingDetail.innerHTML = `
 
             <span class="tracking-detail-label">
@@ -3589,9 +3534,7 @@ function setupOnlineTrackingInteractive() {
             <h4>${data.heading}</h4>
 
             <ul>
-                ${data.points.map(point => `
-                    <li>${point}</li>
-                `).join("")}
+                ${data.points.map(point => `<li>${point}</li>`).join("")}
             </ul>
 
             <div class="tracking-example">
@@ -3604,19 +3547,19 @@ function setupOnlineTrackingInteractive() {
                 <button
                     type="button"
                     class="tracking-prev"
-                    ${index === 0 ? "disabled" : ""}
+                    ${currentIndex === 0 ? "disabled" : ""}
                 >
                     ← Previous
                 </button>
 
                 <span class="tracking-count">
-                    ${index + 1} / ${keys.length}
+                    ${currentIndex + 1} / ${keys.length}
                 </span>
 
                 <button
                     type="button"
                     class="tracking-next"
-                    ${index === keys.length - 1 ? "disabled" : ""}
+                    ${currentIndex === keys.length - 1 ? "disabled" : ""}
                 >
                     Next →
                 </button>
@@ -3625,50 +3568,39 @@ function setupOnlineTrackingInteractive() {
         `;
     }
 
-    // Component selection
-    trackingNodes.forEach((node, index) => {
+    // CLICK COMPONENT BUTTONS
+    trackingNodes.forEach(node => {
 
         node.addEventListener("click", () => {
 
             const selectedIndex = keys.indexOf(node.dataset.tracking);
 
-            showTrackingComponent(selectedIndex);
+            if (selectedIndex !== -1) {
+                showTrackingComponent(selectedIndex);
+            }
 
         });
 
     });
 
-    // Previous / Next buttons
+    // PREVIOUS / NEXT NAVIGATION
     trackingDetail.addEventListener("click", function(event) {
 
-        const currentIndex = trackingNodes.length
-            ? Array.from(trackingNodes).findIndex(node =>
-                node.classList.contains("active")
-            )
-            : -1;
-
         if (event.target.closest(".tracking-next")) {
-
-            if (currentIndex < keys.length - 1) {
-                showTrackingComponent(currentIndex + 1);
-            }
-
+            showTrackingComponent(currentIndex + 1);
         }
 
         if (event.target.closest(".tracking-prev")) {
-
-            if (currentIndex > 0) {
-                showTrackingComponent(currentIndex - 1);
-            }
-
+            showTrackingComponent(currentIndex - 1);
         }
 
     });
 
-    // Display Network Tracking when the topic opens
+    // START WITH NETWORK
     showTrackingComponent(0);
 
 }
+
 function setupCookieInteractive() {
 
     const cookieButtons = document.querySelectorAll(".cookie-option");
@@ -4585,3 +4517,207 @@ function setupWeek10Quiz() {
 
     renderQuestion();
 }
+function setupReconNavigation() {
+
+    const nodes = document.querySelectorAll(".recon2-node");
+    const previousBtn = document.getElementById("recon2Previous");
+    const nextBtn = document.getElementById("recon2Next");
+
+    if (!nodes.length || !previousBtn || !nextBtn) return;
+
+    function updateButtons() {
+        const activeIndex = Array.from(nodes).findIndex(
+            node => node.classList.contains("active")
+        );
+
+        previousBtn.disabled = activeIndex <= 0;
+        nextBtn.disabled = activeIndex >= nodes.length - 1;
+    }
+
+    nodes.forEach(node => {
+        node.addEventListener("click", updateButtons);
+    });
+
+    previousBtn.addEventListener("click", () => {
+        const activeIndex = Array.from(nodes).findIndex(
+            node => node.classList.contains("active")
+        );
+
+        if (activeIndex > 0) {
+            nodes[activeIndex - 1].click();
+        }
+    });
+
+    nextBtn.addEventListener("click", () => {
+        const activeIndex = Array.from(nodes).findIndex(
+            node => node.classList.contains("active")
+        );
+
+        if (activeIndex < nodes.length - 1) {
+            nodes[activeIndex + 1].click();
+        }
+    });
+
+    updateButtons();
+}
+function setupWeaponizationNavigation() {
+
+    const nodes = document.querySelectorAll(".weapon-node");
+    const previousBtn = document.getElementById("weaponPrevious");
+    const nextBtn = document.getElementById("weaponNext");
+
+    if (!nodes.length || !previousBtn || !nextBtn) return;
+
+    function updateButtons() {
+        const activeIndex = Array.from(nodes).findIndex(
+            node => node.classList.contains("active")
+        );
+
+        previousBtn.disabled = activeIndex <= 0;
+        nextBtn.disabled = activeIndex >= nodes.length - 1;
+    }
+
+    nodes.forEach(node => {
+        node.addEventListener("click", updateButtons);
+    });
+
+    previousBtn.addEventListener("click", () => {
+        const activeIndex = Array.from(nodes).findIndex(
+            node => node.classList.contains("active")
+        );
+
+        if (activeIndex > 0) {
+            nodes[activeIndex - 1].click();
+        }
+    });
+
+    nextBtn.addEventListener("click", () => {
+        const activeIndex = Array.from(nodes).findIndex(
+            node => node.classList.contains("active")
+        );
+
+        if (activeIndex < nodes.length - 1) {
+            nodes[activeIndex + 1].click();
+        }
+    });
+
+    updateButtons();
+}
+
+// =========================================
+// EXPLOITATION INTERACTIVE DIAGRAM
+// =========================================
+
+function setupExploitationInteractive() {
+
+    const steps = [
+        {
+            title: "Identify Weakness",
+            description: "The attacker looks for a weakness in the target system.",
+            example: "An application has an outdated version."
+        },
+        {
+            title: "Target Vulnerability",
+            description: "The attacker attempts to exploit the identified weakness.",
+            example: "The outdated application contains a known security vulnerability."
+        },
+        {
+            title: "Gain Unauthorized Access",
+            description: "The vulnerability may allow access without permission.",
+            example: "The attacker gains access to a restricted system area."
+        },
+        {
+            title: "Exploitation Successful",
+            description: "The vulnerability has been exploited successfully.",
+            example: "The system may now be ready for the Installation stage."
+        }
+    ];
+
+    let currentStep = 0;
+
+    const title = document.getElementById("exploitTitle");
+    const description = document.getElementById("exploitDescription");
+    const example = document.getElementById("exploitExample");
+    const stepNumber = document.getElementById("exploitStepNumber");
+    const stepName = document.getElementById("exploitStepName");
+    const progressBar = document.getElementById("exploitProgressBar");
+    const prevBtn = document.getElementById("exploitPrev");
+    const nextBtn = document.getElementById("exploitNext");
+
+    const diagramSteps = document.querySelectorAll(".exploit-diagram-step");
+
+    if (
+        !title || !description || !example ||
+        !stepNumber || !stepName || !progressBar ||
+        !prevBtn || !nextBtn
+    ) return;
+
+    function showStep() {
+
+        const step = steps[currentStep];
+
+        title.textContent = step.title;
+        description.textContent = step.description;
+        example.textContent = step.example;
+
+        stepNumber.textContent = `STEP 0${currentStep + 1} / 04`;
+        stepName.textContent = step.title;
+
+        progressBar.style.width =
+            `${((currentStep + 1) / steps.length) * 100}%`;
+
+        // Update diagram
+        diagramSteps.forEach((node, index) => {
+
+            node.classList.toggle("active", index === currentStep);
+
+            node.classList.toggle("completed", index < currentStep);
+
+        });
+
+        prevBtn.disabled = currentStep === 0;
+
+        nextBtn.textContent =
+            currentStep === steps.length - 1
+                ? "Start Again ↻"
+                : "Next →";
+    }
+
+    // Previous button
+    prevBtn.addEventListener("click", () => {
+
+        if (currentStep > 0) {
+            currentStep--;
+            showStep();
+        }
+
+    });
+
+    // Next button
+    nextBtn.addEventListener("click", () => {
+
+        if (currentStep === steps.length - 1) {
+            currentStep = 0;
+        } else {
+            currentStep++;
+        }
+
+        showStep();
+
+    });
+
+    // Diagram buttons
+    diagramSteps.forEach((node, index) => {
+
+        node.addEventListener("click", () => {
+
+            currentStep = index;
+            showStep();
+
+        });
+
+    });
+
+    showStep();
+}
+
