@@ -504,10 +504,7 @@ function selectTopic(topicId) {
         <strong>Gain Unauthorized Access</strong>
     </button>
 
-    <button type="button" class="exploit-diagram-step" data-step="3">
-        <span>04</span>
-        <strong>Exploitation Successful</strong>
-    </button>
+    
 
 </div>
                 <div class="exploit-interactive">
