@@ -458,96 +458,304 @@ function selectTopic(topicId) {
         `;
 
 
-    // =====================================
-    // TOPIC 05 - EXPLOITATION
-    // =====================================
+    
+// =====================================
+// TOPIC 05 - EXPLOITATION
+// =====================================
 
-    } else if (topicId === "exploitation") {
+} else if (topicId === "exploitation") {
 
-        topicContent.innerHTML = `
-            <div class="lesson-header">
-                <span class="lesson-tag">TOPIC 05 • WEEK 10</span>
-                <h1>04. Exploitation</h1>
-                <p>The fourth stage of the Cyber Kill Chain.</p>
+    topicContent.innerHTML = `
+        <div class="lesson-header">
+            <span class="lesson-tag">TOPIC 05 • WEEK 10</span>
+            <h1>04. Exploitation</h1>
+            <p>The fourth stage of the Cyber Kill Chain.</p>
+        </div>
+
+        <!-- DEFINITION + INTERACTIVE PROCESS -->
+
+        <section class="lesson-section">
+
+            <h2>1. What is Exploitation?</h2>
+
+            <p>
+                Exploitation is the fourth stage of the Cyber Kill Chain.
+                In this stage, the attacker takes advantage of a weakness
+                or vulnerability in the target system to gain unauthorized
+                access or execute malicious code.
+            </p>
+
+            <h2>2. Exploitation Process</h2>
+
+            <p>
+                Click each step to understand how an attacker exploits
+                a weakness in the target system.
+            </p>
+
+            <!-- THREE-STEP DIAGRAM -->
+
+            <div class="exploit-diagram">
+
+                <button type="button"
+                    class="exploit-diagram-step active"
+                    data-step="0">
+                    <span>01</span>
+                    <strong>Identify Weakness</strong>
+                </button>
+
+                <button type="button"
+                    class="exploit-diagram-step"
+                    data-step="1">
+                    <span>02</span>
+                    <strong>Target Vulnerability</strong>
+                </button>
+
+                <button type="button"
+                    class="exploit-diagram-step"
+                    data-step="2">
+                    <span>03</span>
+                    <strong>Gain Unauthorized Access</strong>
+                </button>
+
             </div>
 
-            <section class="lesson-section">
-                <h2>1. What is Exploitation?</h2>
-                <p>
-                    Exploitation is the fourth stage of the Cyber Kill Chain.
-                    In this stage, the attacker takes advantage of a weakness
-                    or vulnerability in the target system to gain unauthorized
-                    access or execute malicious code.
-                </p>
-            </section>
+            <!-- INTERACTIVE EXPLANATION -->
 
+            <div class="exploit-interactive">
 
-            <section class="lesson-section">
-                <h2>2.Exploitation Process</h2>
-               
-<!-- EXPLOITATION FOUR-STEP DIAGRAM -->
-
-<div class="exploit-diagram">
-
-    <button type="button" class="exploit-diagram-step active" data-step="0">
-        <span>01</span>
-        <strong>Identify Weakness</strong>
-    </button>
-
-    <button type="button" class="exploit-diagram-step" data-step="1">
-        <span>02</span>
-        <strong>Target Vulnerability</strong>
-    </button>
-
-    <button type="button" class="exploit-diagram-step" data-step="2">
-        <span>03</span>
-        <strong>Gain Unauthorized Access</strong>
-    </button>
-
-    
-
-</div>
-                <div class="exploit-interactive">
-                    <div class="exploit-progress">
-                        <span id="exploitStepNumber">STEP 01 / 04</span>
-                        <span id="exploitStepName">Identify Weakness</span>
-                    </div>
-
-                    <div class="exploit-progress-track">
-                        <div id="exploitProgressBar"></div>
-                    </div>
-
-                    <div class="exploit-content">
-                        <h3 id="exploitTitle">Identify Weakness</h3>
-                        <p id="exploitDescription">
-                            The attacker looks for a weakness in the target system.
-                        </p>
-
-                        <div class="exploit-example">
-                            <strong>EXAMPLE</strong>
-                            <p id="exploitExample">
-                                An application has an outdated version.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="exploit-controls">
-                        <button id="exploitPrev" disabled>← Previous</button>
-                        <button id="exploitNext">Next →</button>
-                    </div>
+                <div class="exploit-progress">
+                    <span id="exploitStepNumber">STEP 01 / 03</span>
+                    <span id="exploitStepName">Identify Weakness</span>
                 </div>
-            </section>
-             <section class="lesson-section">
-                <h2>3.Prevention </h2>
-                <ul>
-                    <li>Keep software updated.</li>
-                    <li>Perform regular security testing.</li>
-                    <li>Use firewalls.</li>
-                </ul>
-            </section>
-        `;
 
-        setupExploitationInteractive();
+                <div class="exploit-progress-track">
+                    <div id="exploitProgressBar"></div>
+                </div>
+
+                <div class="exploit-content">
+
+                    <h3 id="exploitTitle">Identify Weakness</h3>
+
+                    <p id="exploitDescription">
+                        The attacker looks for a weakness in the target system.
+                    </p>
+
+                    <div class="exploit-example">
+                        <strong>EXAMPLE</strong>
+                        <p id="exploitExample">
+                            An application has an outdated version.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="exploit-controls">
+
+                    <button type="button" id="exploitPrev" disabled>
+                        ← Previous
+                    </button>
+
+                    <button type="button" id="exploitNext">
+                        Next →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMMON TARGETS -->
+
+        <section class="lesson-section">
+
+            <h2>3. Common Targets of Exploitation</h2>
+
+            <p>
+                Attackers can target different parts of a computer system,
+                such as:
+            </p>
+
+            <div class="target-list">
+
+                <div class="target-item">
+                    <h3>🌐 Web Applications</h3>
+                    <p>
+                        Websites may contain security flaws that attackers can misuse.
+                    </p>
+                </div>
+
+                <div class="target-item">
+                    <h3>💻 Operating Systems</h3>
+                    <p>
+                        Outdated operating systems may have security weaknesses.
+                    </p>
+                </div>
+
+                <div class="target-item">
+                    <h3>🖥️ Servers</h3>
+                    <p>
+                        Attackers may target servers to access stored information.
+                    </p>
+                </div>
+
+                <div class="target-item">
+                    <h3>🌐 Network Devices</h3>
+                    <p>
+                        Routers and other network devices may contain security flaws.
+                    </p>
+                </div>
+
+                <div class="target-item">
+                    <h3>⚙️ Software Applications</h3>
+                    <p>
+                        Programs with coding errors can become targets.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREVENTION -->
+
+        <section class="lesson-section">
+
+            <h2>4. Prevention</h2>
+
+            <ul>
+                <li>Keep software updated.</li>
+                <li>Perform regular security testing.</li>
+                <li>Use firewalls.</li>
+            </ul>
+
+        </section>
+    `;
+
+    setupExploitationInteractive();
+
+
+// =========================================
+// EXPLOITATION INTERACTIVE DIAGRAM
+// =========================================
+
+function setupExploitationInteractive() {
+
+    const steps = [
+        {
+            title: "Identify Weakness",
+            description: "The attacker looks for a weakness in the target system.",
+            example: "An application has an outdated version."
+        },
+        {
+            title: "Target Vulnerability",
+            description: "The attacker attempts to exploit the identified weakness.",
+            example: "The outdated application contains a known security vulnerability."
+        },
+        {
+            title: "Gain Unauthorized Access",
+            description: "The vulnerability may allow access without permission.",
+            example: "The attacker gains access to a restricted system area."
+        }
+    ];
+
+    let currentStep = 0;
+
+    const title = document.getElementById("exploitTitle");
+    const description = document.getElementById("exploitDescription");
+    const example = document.getElementById("exploitExample");
+    const stepNumber = document.getElementById("exploitStepNumber");
+    const stepName = document.getElementById("exploitStepName");
+    const progressBar = document.getElementById("exploitProgressBar");
+    const prevBtn = document.getElementById("exploitPrev");
+    const nextBtn = document.getElementById("exploitNext");
+
+    const diagramButtons = document.querySelectorAll(
+        ".exploit-diagram-step"
+    );
+
+    if (
+        !title || !description || !example ||
+        !stepNumber || !stepName || !progressBar ||
+        !prevBtn || !nextBtn
+    ) return;
+
+    function showStep() {
+
+        const step = steps[currentStep];
+
+        title.textContent = step.title;
+        description.textContent = step.description;
+        example.textContent = step.example;
+
+        stepNumber.textContent =
+            `STEP 0${currentStep + 1} / 03`;
+
+        stepName.textContent = step.title;
+
+        progressBar.style.width =
+            `${((currentStep + 1) / steps.length) * 100}%`;
+
+        prevBtn.disabled = currentStep === 0;
+
+        nextBtn.textContent =
+            currentStep === steps.length - 1
+                ? "Start Again ↻"
+                : "Next →";
+
+        // Update active diagram button
+
+        diagramButtons.forEach((btn, index) => {
+            btn.classList.toggle(
+                "active",
+                index === currentStep
+            );
+        });
+    }
+
+    // Previous button
+
+    prevBtn.addEventListener("click", () => {
+
+        if (currentStep > 0) {
+            currentStep--;
+            showStep();
+        }
+
+    });
+
+    // Next button
+
+    nextBtn.addEventListener("click", () => {
+
+        if (currentStep === steps.length - 1) {
+            currentStep = 0;
+        } else {
+            currentStep++;
+        }
+
+        showStep();
+
+    });
+
+    // Diagram buttons
+
+    diagramButtons.forEach((btn) => {
+
+        btn.addEventListener("click", () => {
+
+            currentStep = Number(btn.dataset.step);
+
+            showStep();
+
+        });
+
+    });
+
+    showStep();
+}
 
 
     // =====================================
