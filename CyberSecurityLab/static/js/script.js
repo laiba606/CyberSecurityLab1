@@ -598,9 +598,7 @@ function selectTopic(topicId) {
 
             <section class="lesson-section">
                 <h2>3. Installation Process</h2>
-                <p>
-                    Explore the four steps using Next and Previous.
-                </p>
+               
 <!-- INSTALLATION FOUR-STEP DIAGRAM -->
 <div class="installation-diagram">
 
@@ -705,9 +703,7 @@ function selectTopic(topicId) {
 
             <section class="lesson-section">
                 <h2>3.Command & Control Process</h2>
-                <p>
-                    Explore the four steps using Next and Previous.
-                </p>
+                
 <!-- COMMAND & CONTROL FOUR-STEP DIAGRAM -->
 <div class="c2-diagram">
 
