@@ -3330,28 +3330,28 @@ function setupC2Interactive() {
         {
             title: "Establish Communication",
             description:
-                "The compromised system establishes communication with the attacker's command and control infrastructure.",
+                "The attacker creates a connection between the infected computer and their server so they can communicate with each other.",
             example:
                 "A security monitoring tool detects unusual outgoing network communication."
         },
         {
             title: "Send Commands",
             description:
-                "The attacker may send commands to the compromised system through the established communication channel.",
+                "The attacker sends instructions to the infected computer about what actions it should perform.",
             example:
                 "A remote command is received by a compromised system."
         },
         {
             title: "Receive Information",
             description:
-                "The compromised system may send collected information or activity updates back to the attacker.",
+                "The infected computer sends information back to the attacker's server, such as system details or collected data.",
             example:
                 "Unusual outgoing data transfers may appear in network monitoring logs."
         },
         {
             title: "Remote Control",
             description:
-                "The attacker may use the communication channel to control the compromised system remotely.",
+                "The attacker controls the infected computer from a distance and makes it perform different actions.",
             example:
                 "The system may remain under remote control before the final attack stage."
         }
