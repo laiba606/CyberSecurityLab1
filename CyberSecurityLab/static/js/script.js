@@ -946,7 +946,7 @@ function setupExploitationInteractive() {
 
 <section class="lesson-section">
 
-    <h2>3. Common C2 Communication Methods</h2>
+    <h2>2. Common C2 Communication Methods</h2>
 
     <p>
         Attackers may use different communication methods
@@ -982,7 +982,7 @@ function setupExploitationInteractive() {
 </section>
 
             <section class="lesson-section">
-                <h2>2.Prevention </h2>
+                <h2>3.Prevention </h2>
                 <ul>
                     <li>Monitor unusual network traffic.</li>
                     <li>Use firewalls to block suspicious connections.</li>
