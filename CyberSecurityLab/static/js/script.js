@@ -492,17 +492,9 @@ function selectTopic(topicId) {
                 </p>
             </section>
 
-            <section class="lesson-section">
-                <h2>2. What Happens During Exploitation?</h2>
-                <ul>
-                    <li>The attacker identifies a weakness in the target system.</li>
-                    <li>The attacker uses that weakness to exploit the system.</li>
-                    <li>The exploitation may allow unauthorized access or execution of malicious code.</li>
-                </ul>
-            </section>
 
             <section class="lesson-section">
-                <h2>3.Exploitation Process</h2>
+                <h2>2.Exploitation Process</h2>
                
 <!-- EXPLOITATION FOUR-STEP DIAGRAM -->
 
@@ -558,6 +550,14 @@ function selectTopic(topicId) {
                         <button id="exploitNext">Next →</button>
                     </div>
                 </div>
+            </section>
+             <section class="lesson-section">
+                <h2>3.Prevention </h2>
+                <ul>
+                    <li>Keep software updated.</li>
+                    <li>Perform regular security testing.</li>
+                    <li>Use firewalls.</li>
+                </ul>
             </section>
         `;
 
