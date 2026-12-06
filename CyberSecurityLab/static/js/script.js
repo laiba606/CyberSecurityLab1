@@ -588,16 +588,7 @@ function selectTopic(topicId) {
             </section>
 
             <section class="lesson-section">
-                <h2>2. What Happens?</h2>
-                <ul>
-                    <li>The attacker installs malware on the target system.</li>
-                    <li>The malware may run in the background.</li>
-                    <li>It may allow the attacker to maintain access to the compromised system.</li>
-                </ul>
-            </section>
-
-            <section class="lesson-section">
-                <h2>3. Installation Process</h2>
+                <h2>2. Installation Process</h2>
                
 <!-- INSTALLATION FOUR-STEP DIAGRAM -->
 <div class="installation-diagram">
@@ -662,6 +653,14 @@ function selectTopic(topicId) {
                     </div>
 
                 </div>
+            </section>
+             <section class="lesson-section">
+                <h2>3.Prevention </h2>
+                <ul>
+                    <li>Install trusted antivirus software.</li>
+                    <li>Do not open suspicious email attachments.</li>
+                    <li>Monitor unusual system activities.</li>
+                </ul>
             </section>
         `;
 
