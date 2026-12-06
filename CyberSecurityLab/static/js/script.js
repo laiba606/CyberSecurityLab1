@@ -690,18 +690,9 @@ function selectTopic(topicId) {
                 </p>
             </section>
 
-            <section class="lesson-section">
-                <h2>2. What Happens During Command & Control?</h2>
-                <ul>
-                    <li>The compromised system communicates with the attacker.</li>
-                    <li>The attacker may send commands remotely.</li>
-                    <li>The compromised system may send information back to the attacker.</li>
-                    <li>This communication may help the attacker control the compromised system.</li>
-                </ul>
-            </section>
 
             <section class="lesson-section">
-                <h2>3.Command & Control Process</h2>
+                <h2>2.Command & Control Process</h2>
                 
 <!-- COMMAND & CONTROL FOUR-STEP DIAGRAM -->
 <div class="c2-diagram">
@@ -768,6 +759,14 @@ function selectTopic(topicId) {
 
                 </div>
             </section>
+            <section class="lesson-section">
+                <h2>3.Prevention </h2>
+                <ul>
+                    <li>Monitor unusual network traffic.</li>
+                    <li>Use firewalls to block suspicious connections.</li>
+                    <li>Keep security software updated.</li>
+                </ul>
+            </section>
         `;
 
         setupC2Interactive();
@@ -793,17 +792,7 @@ function selectTopic(topicId) {
                     achieve their final goal after gaining access to the target system.
                 </p>
             </div>
-
-            <div class="lesson-section">
-                <h2>2. What Happens in This Stage?</h2>
-                <ul class="defense-list">
-                    <li>Steal sensitive or confidential information.</li>
-                    <li>Modify or delete important data.</li>
-                    <li>Disrupt the organization's services.</li>
-                    <li>Achieve the attacker's intended goal.</li>
-                </ul>
-            </div>
-
+            
             <div class="lesson-section">
                 <h2>3. Interactive Diagram</h2>
                 <p>
@@ -863,6 +852,14 @@ function selectTopic(topicId) {
                         <button id="objectiveNext">Next</button>
                     </div>
                 </div>
+            </div>
+            <div class="lesson-section">
+                <h2>3. Prevention</h2>
+                <ul class="defense-list">
+                    <li>Use strong passwords and multi-factor authentication (MFA).</li>
+                    <li>Encrypt sensitive and confidential information.</li>
+                    <li>Maintain regular data backups.</li>
+                </ul>
             </div>
         `;
 
