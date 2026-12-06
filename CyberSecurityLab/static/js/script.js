@@ -503,9 +503,7 @@ function selectTopic(topicId) {
 
             <section class="lesson-section">
                 <h2>3.Exploitation Process</h2>
-                <p>
-                    Explore the four steps using Next and Previous.
-                </p>
+               
 <!-- EXPLOITATION FOUR-STEP DIAGRAM -->
 
 <div class="exploit-diagram">
