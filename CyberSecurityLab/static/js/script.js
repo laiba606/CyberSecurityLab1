@@ -301,22 +301,11 @@ function selectTopic(topicId) {
                 </p>
             </section>
 
-            <section class="lesson-section">
-                <h2>2. What Happens During Weaponization?</h2>
-                <ul>
-                    <li>Selects a malicious file or tool.</li>
-                    <li>Identifies a weakness in the target system.</li>
-                    <li>Prepares an exploit to take advantage of that weakness.</li>
-                    <li>Combines the malicious content with the exploit.</li>
-                    <li>Prepares it for delivery to the target.</li>
-                </ul>
-            </section>
-
             <section class="recon2-section">
                 <div class="recon2-heading">
                     <div>
                         <span class="recon2-label">INTERACTIVE LEARNING</span>
-                        <h2>3. Weaponization Process</h2>
+                        <h2>2. Weaponization Process</h2>
                         <p>
                             Click each step to understand how an attacker
                             prepares a malicious file or tool.
