@@ -4600,12 +4600,8 @@ function setupExploitationInteractive() {
             title: "Gain Unauthorized Access",
             description: "The vulnerability may allow access without permission.",
             example: "The attacker gains access to a restricted system area."
-        },
-        {
-            title: "Exploitation Successful",
-            description: "The vulnerability has been exploited successfully.",
-            example: "The system may now be ready for the Installation stage."
         }
+        
     ];
 
     let currentStep = 0;
