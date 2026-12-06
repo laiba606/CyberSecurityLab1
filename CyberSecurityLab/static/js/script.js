@@ -4630,8 +4630,7 @@ function setupExploitationInteractive() {
         title.textContent = step.title;
         description.textContent = step.description;
         example.textContent = step.example;
-
-        stepNumber.textContent = `STEP 0${currentStep + 1} / 04`;
+        stepNumber.textContent = `STEP 0${currentStep + 1} / 03`;
         stepName.textContent = step.title;
 
         progressBar.style.width =
