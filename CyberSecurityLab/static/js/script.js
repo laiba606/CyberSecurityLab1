@@ -2869,6 +2869,7 @@ function setupWeaponizationInteractive() {
     showWeaponStep(initialIndex);
 }
 
+
 // =========================================
 // EXPLOITATION INTERACTIVE DIAGRAM
 // =========================================
@@ -2891,7 +2892,6 @@ function setupExploitationInteractive() {
             description: "The vulnerability may allow access without permission.",
             example: "The attacker gains access to a restricted system area."
         }
-       
     ];
 
     let currentStep = 0;
@@ -2918,7 +2918,10 @@ function setupExploitationInteractive() {
         description.textContent = step.description;
         example.textContent = step.example;
 
-        stepNumber.textContent = `STEP 0${currentStep + 1} / 04`;
+        // Updated total steps from 04 to 03
+        stepNumber.textContent =
+            `STEP 0${currentStep + 1} / 0${steps.length}`;
+
         stepName.textContent = step.title;
 
         progressBar.style.width =
