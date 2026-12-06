@@ -873,20 +873,8 @@ function setupExploitationInteractive() {
                 <h1>06. Command & Control (C2)</h1>
                 <p>The sixth stage of the Cyber Kill Chain.</p>
             </div>
-
             <section class="lesson-section">
-                <h2>1. What is Command & Control?</h2>
-                <p>
-                    Command & Control (C2) is the sixth stage of the
-                    Cyber Kill Chain. In this stage, the attacker
-                    establishes communication with the compromised
-                    system to send commands and receive information.
-                </p>
-            </section>
-
-
-            <section class="lesson-section">
-                <h2>2.Command & Control Process</h2>
+                <h2>1.Command & Control Process</h2>
                 
 <!-- COMMAND & CONTROL FOUR-STEP DIAGRAM -->
 <div class="c2-diagram">
@@ -953,8 +941,48 @@ function setupExploitationInteractive() {
 
                 </div>
             </section>
+            
+<!-- COMMON C2 COMMUNICATION METHODS -->
+
+<section class="lesson-section">
+
+    <h2>3. Common C2 Communication Methods</h2>
+
+    <p>
+        Attackers may use different communication methods
+        to communicate with compromised systems.
+    </p>
+
+    <div class="c2-method-list">
+
+        <div class="c2-method-item">
+            <h3>🌐 HTTP/HTTPS</h3>
+            <p>
+                Attackers may use normal web traffic to communicate
+                with compromised systems.
+            </p>
+        </div>
+
+        <div class="c2-method-item">
+            <h3>🔎 DNS</h3>
+            <p>
+                Attackers may misuse DNS requests to exchange information.
+            </p>
+        </div>
+
+        <div class="c2-method-item">
+            <h3>📧 Email</h3>
+            <p>
+                Email can sometimes be used as a communication channel.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
             <section class="lesson-section">
-                <h2>3.Prevention </h2>
+                <h2>2.Prevention </h2>
                 <ul>
                     <li>Monitor unusual network traffic.</li>
                     <li>Use firewalls to block suspicious connections.</li>
@@ -979,16 +1007,7 @@ function setupExploitationInteractive() {
             </div>
 
             <div class="lesson-section">
-                <h2>1. What are Actions on Objectives?</h2>
-                <p>
-                    Actions on Objectives is the seventh and final stage of the
-                    Cyber Kill Chain. In this stage, the attacker attempts to
-                    achieve their final goal after gaining access to the target system.
-                </p>
-            </div>
-            
-            <div class="lesson-section">
-                <h2>3. Interactive Diagram</h2>
+                <h2>1.What are Actions on Objectives?</h2>
                 <p>
                     Explore how an attacker may attempt to achieve their final objective.
                 </p>
@@ -1048,7 +1067,7 @@ function setupExploitationInteractive() {
                 </div>
             </div>
             <div class="lesson-section">
-                <h2>3. Prevention</h2>
+                <h2>2. Prevention</h2>
                 <ul class="defense-list">
                     <li>Use strong passwords and multi-factor authentication (MFA).</li>
                     <li>Encrypt sensitive and confidential information.</li>
